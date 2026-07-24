@@ -6,7 +6,7 @@ A beginner-friendly Power BI Customer Segmentation Dashboard developed to analyz
 This project is an interactive Power BI dashboard that analyzes customer data to identify different customer segments and provide business insights.
 
 ## Dashboard Preview
-![Customer Segmentation Dashboard](PowerBI_Dashboard.pdf)
+![Customer Segmentation Dashboard](dashboard.jpeg)
 
 ## Objectives
 - Analyze customer demographics
